@@ -31,11 +31,25 @@ st.markdown("""
     font-size: 18px;
 }
 .quote-card {
-    background-color: white;
+    background-color: #ffffff;
+    color: #1e293b;
     padding: 20px;
     border-radius: 12px;
     border-left: 5px solid #2563eb;
     margin-bottom: 15px;
+}
+
+.quote-card h4 {
+    color: #2563eb !important;
+}
+
+.quote-card p {
+    color: #1e293b !important;
+    font-size: 17px;
+}
+
+.quote-card b {
+    color: #334155 !important;
 }
 </style>
 """, unsafe_allow_html=True)
